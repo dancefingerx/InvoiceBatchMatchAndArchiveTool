@@ -25,7 +25,7 @@
 ## 目录结构
 
 ```text
-D:\develop\code\demo\
+D:\develop\code\InvoiceBatchMatchAndArchiveTool\
 ├── app.py                  # Flask 后端服务（发票解析、动态规划匹配、文件移动、Excel导出）
 ├── start.bat               # Windows 一键启动脚本（自动检查安装依赖并打开浏览器）
 ├── templates/
@@ -48,7 +48,7 @@ D:\develop\code\demo\
 ### 方式二：命令行手动启动
 
 ```bash
-cd /d D:\develop\code\demo
+cd /d D:\develop\code\InvoiceBatchMatchAndArchiveTool
 pip install flask openpyxl pypdf rapidocr_onnxruntime
 python app.py
 ```
@@ -59,12 +59,12 @@ python app.py
 
 ## 使用说明
 
-1. **确认可用发票目录**：页面默认加载 `D:\work\doc\发票\发票\可用发票`，可按需修改并点击**刷新目录**（如需忽略缓存重新解析，可点击**重新强制识别**）。
+1. **确认可用发票目录**：页面默认加载 `D:\doc\发票`，可按需修改并点击**刷新目录**（如需忽略缓存重新解析，可点击**重新强制识别**）。
 2. **输入目标总金额**：在“目标总金额（元）”输入框中填写需要凑单的报销金额（如 `200`），点击**匹配组合**。
 3. **核对并归档**：
    - 查看匹配结果中的目标金额、匹配合计、超出金额及明细列表。
    - 点击**导出 Excel（编码 + 金额）**下载报销明细表格。
-   - 填写“一键移动目标目录”（如 `D:\work\doc\发票\发票\已选发票`），点击**一键移动到目标目录**完成文件归档。
+   - 填写“一键移动目标目录”（如 `D:\doc\发票`），点击**一键移动到目标目录**完成文件归档。
 
 ---
 
